@@ -1,0 +1,5 @@
+Most pages are formatted with Asciidoc, for pedagogical purpose, and to take advantage of
+
+* advanced formatting features
+* extensibility (custom attributes and blocks)
+* possibility to be used for professionnal documentation (pdf generation)
