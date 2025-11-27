@@ -1,0 +1,45 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+:toc:
+
+Zod is a validation library
+
+toc::[]
+
+NOTE: https://zod.dev/[Official Documentation]
+
+== Features
+
+=== Schema definition
+
+Primitive types are
+
+* `z.string()`
+* `z.number()`
+* `z.boolean()`
+* `z.symbol()`
+* `z.undefined()`
+* `z.null()`
+...
+
+[source, ts]
+----
+const User = z.object({
+  username: z.string(),
+  id: z.number()
+});
+----
+
+IMPORTANT: Conversion can be attempted with `z.cocerce.string()` (or any other type)
+
+=== Parsing
+
+=== Error handling
+
+=== Type inference (duck typing)
