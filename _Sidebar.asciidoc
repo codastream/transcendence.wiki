@@ -1,0 +1,4 @@
+You can use AsciiDoc if you want to take advantage of
+
+* advanced formatting (tables, cross references, includes, conditional content)
+* extensibility (custom blocks and attributes)
