@@ -1,3 +1,6 @@
+
+<img width="420" height="420" alt="image" src="https://github.com/user-attachments/assets/280b102a-dc81-455c-a992-58a3f9d095a4" />
+
 # Typescript, NodeJS and Fastify
 
 - [[TypeScript]]
