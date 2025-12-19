@@ -1,5 +1,3 @@
-* [[Home|Home]]
----
-**Admin**
+# [[Home|Home]]
+
 * [[Page model|_Template]]
----
