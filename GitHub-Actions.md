@@ -14,10 +14,10 @@ Our project should define
 - Scripts (in `package.json` and to a certain extent separate files). 
 
 ```json
-  - "build": "tsc",
-  - "lint": "eslint .",
-  - "test": "vitest",
-  - "postinstall": "prisma generate"
+  "build": "tsc",
+  "lint": "eslint .",
+  "test": "vitest",
+  "postinstall": "prisma generate",
 ```
 
 ## Configuration
