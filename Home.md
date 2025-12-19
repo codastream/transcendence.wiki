@@ -24,8 +24,8 @@
 - [[ESLint]] offers analysis tools.
 - [[Prettier]] helps harmonize formatting.
 
-## Pre-commit Hooks
-- [[Husky]]
+## Git Hooks and commit lints
+- [Husky](https://github.com/codastream/transcendence/wiki/Husky,-Commit-lints-and-git-hooks)
 
 ## Continuous Integration
 - [[GitHub Actions]]
