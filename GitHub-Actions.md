@@ -4,6 +4,8 @@ In the context of Transcendence project, it is especially helpful for:
 - code quality: automation of linters, compilation and tests on pushed and PR to main
 - portability: allows testing in a clean Ubuntu environment
 
+Alternatives : Jenkins
+
 # Setup
 
 ## Prerequisites
@@ -52,7 +54,7 @@ jobs:
         node-version: [24.x]
 
     steps:
-      # Check out the repository code
+      # Check out the repository code = clone it
       - name: Checkout Code
         uses: actions/checkout@v4
 
@@ -97,7 +99,10 @@ No attempt yet
 | Use GitHub Secrets | Commit .env files |
 | Always include npx prisma generate before building or testing | - |
 | Separate jobs : split linting, building, testing | - |
-| Pin action versions | - |
+| Pin action versions on a SHA| Not pin or pin on a tag such as `@v1` |
+
+> [!TIP]
+> To get a tag SHA `gh api repos/actions/checkout/commits/v4 --jq .sha`
 
 ## Resources
 
@@ -105,6 +110,7 @@ No attempt yet
 | :---: | :--- | :--- |
 | 📄 | [Official Docs](https://docs.github.com/en/actions) | - |
 | 📄 | [Starter workflow](https://github.com/actions/starter-workflows/blob/main/ci/node.js.yml) | - |
-| 💡 | [Stephane Robert](https://blog.stephane-robert.info/docs/pipeline-cicd/github/) | - |
+| 💡 | [Good intro](https://blog.stephane-robert.info/docs/pipeline-cicd/github/) | - |
+| 💡 | [Sécurité GHA](https://blog.stephane-robert.info/docs/pipeline-cicd/github/securite/) | - |
 
 Legend: 📄 Doc, 📘 Book, 🎥 Video, 💻 GitHub, 📦 Package, 💡 Blog
