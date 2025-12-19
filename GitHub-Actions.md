@@ -31,6 +31,14 @@ At the project root, in a .yml file
     └── ci.yml
 ```
 
+## Matrixes
+
+Can execute in parallel a job on different configuration (ex: different Node versions or OS)
+
+## CLI
+
+
+
 # Use cases
 
 ## Continuous integration workflow
@@ -110,6 +118,8 @@ No attempt yet
 | :---: | :--- | :--- |
 | 📄 | [Official Docs](https://docs.github.com/en/actions) | - |
 | 📄 | [Starter workflow](https://github.com/actions/starter-workflows/blob/main/ci/node.js.yml) | - |
+| 📦 | [Official CLI](https://cli.github.com/) | - |
+| 📦 | [ACT](https://github.com/nektos/act) | Test workflows locally |
 | 💡 | [Good intro](https://blog.stephane-robert.info/docs/pipeline-cicd/github/) | - |
 | 💡 | [Sécurité GHA](https://blog.stephane-robert.info/docs/pipeline-cicd/github/securite/) | - |
 
