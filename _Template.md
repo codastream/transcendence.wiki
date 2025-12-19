@@ -50,3 +50,5 @@ npm install xxx
 | 🎥 | [Prisma in 100 Seconds](https://youtu.be/...) | Quick intro |
 | 💡 | [Blog article](...) | Config |
 | 📘 | [Book](...) |  |
+
+Legend: 📄 Doc, 📘 Book, 🎥 Video, 💻 GitHub, 📦 Package, 💡 Blog
