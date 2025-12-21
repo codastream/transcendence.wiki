@@ -47,5 +47,6 @@ on DTO fields
 | 📦 | [@fastify/swagger](https://github.com/fastify/fastify-swagger) | to check |
 | 📦 | [@scalar/fastify-api-reference](https://guides.scalar.com/scalar/scalar-api-references/integrations/fastify) | to check |
 | 💻 | [Pro example](https://github.com/microsoft/api-guidelines/blob/vNext/azure/Guidelines.md) | MS Azure guidelines - not checked |
+| 🎥 | [Documenter avec OpenAPI](https://grafikart.fr/tutoriels/swagger-openapi-php-1160) | php but transferable to project |
 
 Legend: 📄 Doc, 📘 Book, 🎥 Video, 💻 GitHub, 📦 Package, 💡 Blog
