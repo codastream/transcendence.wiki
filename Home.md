@@ -1,21 +1,53 @@
 
 <img width="420" height="420" alt="image" src="https://github.com/user-attachments/assets/280b102a-dc81-455c-a992-58a3f9d095a4" />
 
-# Typescript, NodeJS and Fastify
+ft_transcendence project gives the opportunity to make a custom project, by picking among a range of modules. We try to document here the concepts and lessons learned.
+
+# Languages and generic tools
 
 - [[TypeScript]]
-- [[NodeJS]]
-- [[Fastify]]
-
-# [[Restful API]]
-
-# [[ELK]]
-
-# Data
+- [[Solidity]] for Blockchain module
 
 - **Embedded Database** with [[Sqlite3]]
-- **Object-Relational Mapping** with [[Prisma]]
 - **Schema Validation** with [[Zod]]
+- **Bundling** with [[Vite]]
+
+# Architecture
+
+## Service common architecture
+
+Most services share a common layered architecture, consisting of
+
+```bash
+.
+├── src
+│   ├── controllers
+│   ├── services
+│   ├── data (optional)
+│   ├── routes
+│   ├── types
+│   ├── config (optional)
+│   └── utils
+├── test
+├── package.json
+├── tsconfig.json
+└── Dockerfile
+```
+
+## Logs and Error Management
+Error management and logging strategies vary by service. However, some common approaches are being implemented to facilitate code readability and app observability.
+
+---
+
+# Security
+
+Common risks we are addressing are related to
+- cross-site scripting (XSS)
+- SQL injection
+- vulnerable dependencies
+- authentication
+
+---
 
 # Quality
 
@@ -24,16 +56,96 @@
 - [[ESLint]] offers analysis tools.
 - [[Prettier]] helps harmonize formatting.
 
+## Testing
+- Unit testing with [[Vitest]]
+
 ## Git Hooks and commit lints
 - [Husky](https://github.com/codastream/transcendence/wiki/Husky,-Commit-lints-and-git-hooks)
 
 ## Continuous Integration
 - [[GitHub Actions]]
 
-## Logs and Error Management
-Error management and logging strategies vary by service. However, some common approaches are being implemented to facilitate code readability and app observability.
+---
 
-# UX and Frontend
+# WEB - Backend framework
 
-- [[Web Components]]
+- [[Fastify]]
+
+# WEB - Frontend
+
+- [[React]]
 - **Styling** with [[CSS]] and [[Tailwind]]
+
+# WEB - Public API
+
+- we tried to build and document using the [[Restful API]] standard
+
+# WEB - ORM
+
+- [[Prisma]]
+
+# WEB - Real-time features
+
+- [[WebSockets]]
+
+# WEB - Basic user interaction
+
+---
+
+# ACCESS - WCAG Compliance
+
+- We considered [[Accessibility]] while developing frontend, although not aiming at 100% compliance with WCAG
+
+---
+
+# UM - Basic user management
+
+# UM - Game statistics and match history
+
+# UM - Advanced permissions system
+
+# UM - OAuth 2.0
+
+- [[OAuth 2.0]]
+
+# UM - 2FA
+
+- [[Two-factor authentication]]
+
+---
+
+# AI - Opponent
+
+---
+
+# GAME - Pong
+
+# GAME - Remote players
+
+# GAME - Tournament system
+
+# GAME - Customization
+
+---
+
+# DEVOPS - ELK Stak 
+
+- [[ELK]]
+
+# DEVOPS - Backend as microservices
+
+---
+
+# BLOCKCHAIN
+
+- [[Avalanche]]
+- [[Hardhat]]
+- [[Solidity]]
+- **securing** with [[Open Zeppelin]]
+
+--- 
+
+# CHOICE - Score display with LEDs
+
+# CHOICE - VR Pong
+
