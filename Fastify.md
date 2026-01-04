@@ -45,5 +45,5 @@ npm install --save-dev @types/node typescript
 | :---: | :--- | :--- |
 | 📄 | [Fastify Documentation](https://fastify.dev/docs/latest/) | Official Reference |
 | 📦 | [fastify-type-provider-zod](https://github.com/turkerdev/fastify-type-provider-zod) | Zod integration docs |
-| 🎥 | [Fastify Crash Course](https://www.youtube.com/watch?v=Lk-uXHkrlhk) | Beginner friendly |
-| 💻 | [Awesome Fastify](https://github.com/fastify/awesome-fastify) | List of community plugins |
+| 🎥 | [Fastify Project structure](https://www.youtube.com/watch?v=qQd77E9gSmc) | - |
+| 💻 | [Awesome Fastify](https://github.com/israeleriston/awesome-fastify) | - |
