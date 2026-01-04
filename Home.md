@@ -14,6 +14,10 @@ ft_transcendence project gives the opportunity to make a custom project, by pick
 
 # Architecture
 
+## API documentation
+
+[[Api Documentation]]
+
 ## Service common architecture
 
 Most services share a common layered architecture, consisting of
@@ -79,6 +83,8 @@ Common risks we are addressing are related to
 # WEB - Public API
 
 - we tried to build and document using the [[Restful API]] standard
+- cf diagram on [[Api Documentation]]
+- cf Swagger automated doc on localhost
 
 # WEB - ORM
 
