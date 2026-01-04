@@ -45,6 +45,8 @@ Most services share a common layered architecture, consisting of
 ## Logs and Error Management
 Error management and logging strategies vary by service. However, some common approaches are being implemented to facilitate code readability and app observability.
 
+- [[Logging and Error management]]
+
 ---
 
 # Security
