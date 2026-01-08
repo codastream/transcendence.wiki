@@ -146,6 +146,8 @@ Common risks we are addressing are related to
 
 # DEVOPS - Backend as microservices
 
+- [[Nginx]] configuration
+
 ---
 
 # BLOCKCHAIN
