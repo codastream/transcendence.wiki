@@ -121,7 +121,7 @@ Utiliser les events Solidity | Utiliser la blockchain comme DB
 Séparer off-chain / on-chain | Commit une clé privée
 Déployer en testnet | Déployer sans contrôle
 ---
-## Resources
+## Ressources
 
 | Type | Ressource                                                      | Notes                              |
 | :--: | :------------------------------------------------------------- | :--------------------------------- |
