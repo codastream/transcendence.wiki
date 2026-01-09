@@ -129,6 +129,5 @@ Type | Ressource | Notes
 -- | -- | --
 📄 | https://hardhat.org/docs | Documentation officielle
 💻 | https://github.com/NomicFoundation/hardhat | Repository GitHub
-🎥 | Hardhat in 100 Seconds | Introduction rapide
-💡 | Hardhat + Ethers.js | Intégration backend
-📘 | Ethereum Smart Contract Dev | Bonnes pratiques
+💡 | [Hardhat + Ethers.js](https://hardhat.org/docs/guides/testing) | Intégration backend
+📘 | [Ethereum Smart Contract Dev ](https://ethereum.org/developers/docs/)| Bonnes pratiques
