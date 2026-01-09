@@ -127,6 +127,5 @@ Déployer en testnet | Déployer sans contrôle
 | :--: | :------------------------------------------------------------- | :--------------------------------- |
 |  📄  | [https://docs.avax.network/](https://docs.avax.network)         | Documentation officielle Avalanche |
 |  📄  | [https://docs.soliditylang.org/](https://docs.soliditylang.org) | Documentation Solidity             |
-|  🎥  | Avalanche in 100 Seconds                                       | Introduction rapide                |
 |  💻  | [https://github.com/ava-labs](https://github.com/ava-labs)     | Écosystème Avalanche               |
-|  💡  | Smart Contracts & EVM                                          | Concepts fondamentaux              |
+|  💡  | [Smart Contracts & EVM    ](https://ethereum.org/developers/docs/)| Concepts fondamentaux              |
