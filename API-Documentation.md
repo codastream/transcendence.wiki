@@ -42,65 +42,16 @@ graph TB
 
 cf [[OpenAPI]] for RESTful specs
 
-### Auth
-
-### Profile
-
 >[!WARNING]
 >Returned `id` is the `authId` in DB. `users/` prefix should perhaps be changed to `users/profiles`
 
-<details>
-<summary><b>GET</b> /api/users/:username</summary>
+### API Specifications
 
-**Description:** Retrieve user by username
-
-**Parameters:**
-- `username` (path) - User's username
-
-**Response:** `200 OK`
-```json
-{
-  "id": 123,
-  "username": "johndoe",
-  "email": "john@example.com",
-  "avatarUrl": "default.png"
-}
-```
-</details>
-
-<details>
-
-<summary><b>POST</b> /users/</summary>
-
-**Description:** Add a profile
-
-**Request Body:**
-```json
-{
-  "id": 456,
-  "username": "toto",
-  "email": "toto@mail.com"
-}
-```
-
-**Response:** `201 Created`
-</details>
-
-## Friends
-
-</details>
-
-<details>
-<summary><b>POST</b> /api/users/friends</summary>
-
-**Description:** Add a friend
-
-**Request Body:**
-```json
-{
-  "id": 456
-}
-```
-
-**Response:** `201 Created`
-</details>
+| Method | Resource | Path | URL Param | Request Param | Request Body | Security (Required role) | Response OK | Response Body | Others Statuses | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **POST** | Auth | `/api/auth/register` | None | None | `username`, `email`, `password` | Public | `200 OK` | `{}` | 400, 409 | ☑️ |
+| **POST** | Auth | `/api/auth/login` | None | None | `username`/`email`, `password` | Public | `200 OK` | `{}` | 401 | ☑️ |
+| **GET** | Profile | `/api/users/:username` | `username` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | ☑️ |
+| **GET** | Profile | `/api/users/:username` | `username` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | 👷 |
+| **POST** | Profile | `/users/` | None | None | `id`, `username`, `email` | Internal (API Key/Service) | `201 Created` | None | 400, 409 | ☑️ |
+| **POST** | Friends | `/api/users/friends` | None | None | `id` | JWT (User) | `201 Created` | None | 400, 401 | ☑️ |
