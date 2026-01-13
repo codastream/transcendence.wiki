@@ -51,7 +51,8 @@ cf [[OpenAPI]] for RESTful specs
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **POST** | Auth | `/api/auth/register` | None | None | `username`, `email`, `password` | Public | `200 OK` | `{}` | 400, 409 | ☑️ |
 | **POST** | Auth | `/api/auth/login` | None | None | `username`/`email`, `password` | Public | `200 OK` | `{}` | 401 | ☑️ |
-| **GET** | Profile | `/api/users/:username` | `username` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | ☑️ |
-| **GET** | Profile | `/api/users/:username` | `username` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | 👷 |
+| **GET** | Profile | `/api/users/:id` | `id` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | 👷 |
+| **GET** | Profile | `/api/users/username/:username` | `username` | None | None | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 404 | ☑️ |
+| **PATCH** | Profile | `/api/users/avatar/:id` | `id` | avatar | `avatarUrl` | JWT (User) | `200 OK` | `id`, `username`, `email`, `avatarUrl` | 400, 401, 404 | ☑️  |
 | **POST** | Profile | `/users/` | None | None | `id`, `username`, `email` | Internal (API Key/Service) | `201 Created` | None | 400, 409 | ☑️ |
 | **POST** | Friends | `/api/users/friends` | None | None | `id` | JWT (User) | `201 Created` | None | 400, 401 | ☑️ |
