@@ -57,9 +57,9 @@ cf [[OpenAPI]] for RESTful specs
 | **POST** | Profile | `/users/` | None | None | `id`, `username`, `email` | Internal (API Key/Service) | `201 Created` | `ProfileDTO` | 400, 409 | ☑️ |
 | **POST** | Friends | `/api/users/friends` | None | None | `id` | JWT (User) | `201 Created` | `FriendshipUnifiedDTO` | 400, 401, 409, 422 | ☑️ |
 | **GET** | Friends | `/api/users/friends/:id` | `id` | None | None | JWT (User) | `200 OK` | `FriendshipUnifiedDTO`[] | 400, 401, 404 | 👷 |
-| **PATCH** | Friends | `/api/users/friends/:id/status` | `id` | None | `status` | JWT (User) | `200 OK` | `FriendshipUnifiedDTO`[] | 400, 401, 404 | 👷 |
-| **PATCH** | Friends | `/api/users/friends/:id/nickname` | `id` | None | `nickname` | JWT (User) | `200 OK` | `FriendshipUnifiedDTO`[] | 400, 401, 404 | 👷 |
-| **DELETE** | Friends | `/api/users/friends/:id` | `id` | None | None | JWT (User) | `200 OK` | `FriendshipUnifiedDTO`[] | 400, 401, 404 | 👷 |
+| **PATCH** | Friends | `/api/users/friends/:id/status` | `id` | None | `status` | JWT (User) | `200 OK` | `FriendshipUnifiedDTO` | 400, 401, 404 | 👷 |
+| **PATCH** | Friends | `/api/users/friends/:id/nickname` | `id` | None | `nickname` | JWT (User) | `200 OK` | `FriendshipUnifiedDTO` | 400, 401, 404 | 👷 |
+| **DELETE** | Friends | `/api/users/friends/:id` | `id` | None | None | JWT (User) | `200 OK` | `FriendshipUnifiedDTO` | 400, 401, 404 | 👷 |
 
 <details>
 <summary>ProfileDTO</summary>
