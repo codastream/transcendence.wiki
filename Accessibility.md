@@ -45,7 +45,7 @@ We aimed at targetting a basic accessibility while developing React components, 
 ## WCAG 2.1 Checklist (Level AA)
 
 | Success Criterion | Requirement |
-| :--- | :--- | :---: |
+| :--- | :--- |
 | **1.1.1 Non-text Content** | Provide text alternatives (alt text) for images. |
 | **1.4.3 Contrast (Min)** | Text contrast ratio of at least 4.5:1. |
 | **2.1.1 Keyboard** | All functionality is available via keyboard. |
