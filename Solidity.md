@@ -33,7 +33,10 @@ export default config;
 >Pour ft_transcendence, le sujet impose l'utilisation d'Avalanche et de Solidity pour enregistrer les scores des tournois de manière immuable. 
 
 >[!WARNING]
->Les fonctions public ou external coûtent du "Gas". Optimisez la visibilité de vos fonctions pour réduire les coûts de transaction.[!CAUTION] >Une fois déployé, un Smart Contract est immuable. Toute erreur de logique ou faille de sécurité (comme la réentrance) est définitive si aucun pattern d'upgrade n'est prévu5.
+>Les fonctions public ou external coûtent du "Gas". Optimisez la visibilité de vos fonctions pour réduire les coûts de transaction.
+
+>[!CAUTION] 
+>Une fois déployé, un Smart Contract est immuable. Toute erreur de logique ou faille de sécurité (comme la réentrance) est définitive si aucun pattern d'upgrade n'est prévu5.
 
 ## Do's & Don'ts
 |✅ Do | ❌ Don't|
