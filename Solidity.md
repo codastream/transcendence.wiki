@@ -26,19 +26,25 @@ export default config;
 ```
 
 ## Use cases
-[!NOTE] Solidity est typé statiquement et supporte l'héritage, les bibliothèques et les types complexes définis par l'utilisateur.[!TIP] Utilisez toujours les dernières versions stables du compilateur (0.8.x+) pour bénéficier des vérifications de débordement (overflow) arithmétique intégrées. 
-[!IMPORTANT] Pour ft_transcendence, le sujet impose l'utilisation d'Avalanche et de Solidity pour enregistrer les scores des tournois de manière immuable. 
-[!WARNING] Les fonctions public ou external coûtent du "Gas". Optimisez la visibilité de vos fonctions pour réduire les coûts de transaction.[!CAUTION] Une fois déployé, un Smart Contract est immuable. Toute erreur de logique ou faille de sécurité (comme la réentrance) est définitive si aucun pattern d'upgrade n'est prévu5.
+>[!NOTE]
+>Solidity est typé statiquement et supporte l'héritage, les bibliothèques et les types complexes définis par l'utilisateur.[!TIP] Utilisez >toujours les dernières versions stables du compilateur (0.8.x+) pour bénéficier des vérifications de débordement (overflow) arithmétique >intégrées. 
+
+>[!IMPORTANT]
+>Pour ft_transcendence, le sujet impose l'utilisation d'Avalanche et de Solidity pour enregistrer les scores des tournois de manière immuable. 
+
+>[!WARNING]
+>Les fonctions public ou external coûtent du "Gas". Optimisez la visibilité de vos fonctions pour réduire les coûts de transaction.[!CAUTION] >Une fois déployé, un Smart Contract est immuable. Toute erreur de logique ou faille de sécurité (comme la réentrance) est définitive si aucun pattern d'upgrade n'est prévu5.
 
 ## Do's & Don'ts
 |✅ Do | ❌ Don't|
 |-- | --|
-|Utiliser require() pour valider les entrées et conditions6. | Ne jamais stocker de mots de passe ou données sensibles en clair sur la blockchain.|
+|Utiliser require() pour valider les entrées et conditions. | Ne jamais stocker de mots de passe ou données sensibles en clair sur la blockchain.|
 |Suivre le style guide officiel (CamelCase pour les fonctions, etc.). | Ne pas ignorer les avertissements du compilateur lors de la build.|
 |Utiliser des variables constant ou immutable pour économiser du Gas. | Éviter les boucles trop longues ou infinies qui bloqueraient la transaction.|
 
 ## Resources
 |Type|Ressource|Notes|
+|-- | -- | --|
 |📄|[Official Solidity Docs](https://docs.soliditylang.org/en/v0.8.33/)|Documentation complète du langage|
 |📄|[Avalanche Docs](https://build.avax.network/docs/primary-network)|Spécificités pour le déploiement sur Avalanche|
 |💻|[OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)|Standards sécurisés (ERC20, Ownable)|
