@@ -5,9 +5,14 @@
 <br />
 
 > **ft_transcendence** project gives the opportunity to make a custom project, by picking from a range of modules.
-> We try to document here the concepts and lessons learned through microservices architecture, blockchain integration, and real-time game development.
+> We try to documen
+<img width="337" height="337" alt="image" src="https://github.com/user-attachments/assets/280b102a-dc81-455c-a992-58a3f9d095a4" />
 
-## 📚 Quick Navigation
+<br />
+<br />
+
+> **ft_transcendence** project gives the opportunity to make a custom project, by picking from a range of modules.
+> We try to documenion
 
 | Category | Pages |
 |----------|-------|
@@ -15,6 +20,7 @@
 | **🔐 Security** | [[Logging and Error management]], [[OAuth 2.0]], [[Two-factor authentication]] |
 | **🌐 Web** | [[Fastify]], [[React]], [[Prisma]], [[WebSockets]], [[Restful API]] |
 | **⛓️ Blockchain** | [[Avalanche]], [[Hardhat]], [[Solidity]], [[Open Zeppelin]] |
+| **🤖 AI & ML** | [[AI Service]], [[Python]], [[Reinforcement Learning]], [[PPO Algorithm]]
 | **🛠️ Dev Tools** | [[TypeScript]], [[Zod]], [[ESLint]], [[Vitest]], [[GitHub Actions]] |
 
 ---
@@ -27,9 +33,9 @@ The project follows a **microservices architecture** with an **API Gateway patte
 
 ```
 Client → Gateway → [Auth | Users | Game | Blockchain] Services
-         ↓
-      JWT Validation
-      Rate Limiting
+         ↓                           ↕
+      JWT Validation            [AI Service]
+      Rate Limiting             (Python/PPO)
       Header Injection
 ```
 
@@ -42,6 +48,9 @@ Client → Gateway → [Auth | Users | Game | Blockchain] Services
 | **Users** | 3002 | Profils utilisateurs, amis, historique matchs | *À documenter* |
 | **Game** | 3003 | Jeu Pong, WebSockets en temps réel | *À documenter* |
 | **Blockchain** | 3004 | Scores de tournois sur Avalanche | *À documenter* |
+| **AI-opponent** | 3005 | Opposant IA (PPO Model) | [[AI Service]]
+
+</body></html>
 
 ### Common Service Architecture
 
@@ -170,6 +179,30 @@ We address common web security risks:
 
 📖 Read more: [[Avalanche]], [[Hardhat]], [[Solidity]]
 
+--🤖 AI & Machine Learning
+
+## Stack
+Technology | Purpose | Documentation
+[[Python]] | AI runtime environment | Data processing, model execution
+[[Stable Baselines3]] | RL Algorithms (PPO) | Model training & loading
+[[Gymnasium]] | Pong Environment | Game simulation for training
+[[FastAPI]] | AI Microservice API | Serving the model to Game Service
+[[NumPy]] | Data Manipulation | Tensor/Array processing
+
+## Architecture & Integration
+
+[Game Service]  ---(POST state)-->  [AI Service]
+     ^                                    |
+     |                               (PPO Model)
+     |                                    |
+     <--(JSON action)---------------------/
+
+## Key Features
+-- Algorithm: Proximal Policy Optimization (PPO) optimized for discrete action spaces.
+-- Training: Trained on 2M+ steps using PongNoFrameskip-v4 env.
+-- Inference: Real-time decision making (<50ms latency) via FastAPI.
+-- State: Stateless API; receives game coordinates, returns paddle movement.
+
 ---
 
 # 🚀 DevOps & Monitoring
@@ -217,7 +250,7 @@ We address common web security risks:
 - 🚧 **WCAG Compliance** → Keyboard navigation, screen readers
 
 ### AI
-- 🚧 **AI Opponent** → Intelligent bot player
+- 🚧 **AI Opponent** → Intelligent bot player by PPO
 
 ### Optional Modules (Choices)
 - 📝 **Score display with LEDs** → Not implemented
@@ -262,6 +295,11 @@ We address common web security risks:
 - [[Solidity]] → Smart contracts
 - [[Open Zeppelin]] → Security
 
+AI & Data Science
+- [[AI Service]] → API reference & integration guide
+- [[Reinforcement Learning]] → Training process & PPO details
+- [[Python]] → Environment setup & dependencies
+
 ### Dev Tools
 - [[ESLint]] → Linting
 - [[Vitest]] → Testing
@@ -281,4 +319,4 @@ We address common web security risks:
 
 ---
 
-**Last Updated**: 27 janvier 2026
+**Last Updated**: 02/02/2026
