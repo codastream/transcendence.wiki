@@ -1,18 +1,9 @@
-
 <img width="337" height="337" alt="image" src="https://github.com/user-attachments/assets/280b102a-dc81-455c-a992-58a3f9d095a4" />
 
 <br />
 <br />
 
 > **ft_transcendence** project gives the opportunity to make a custom project, by picking from a range of modules.
-> We try to documen
-<img width="337" height="337" alt="image" src="https://github.com/user-attachments/assets/280b102a-dc81-455c-a992-58a3f9d095a4" />
-
-<br />
-<br />
-
-> **ft_transcendence** project gives the opportunity to make a custom project, by picking from a range of modules.
-> We try to documenion
 
 | Category | Pages |
 |----------|-------|
