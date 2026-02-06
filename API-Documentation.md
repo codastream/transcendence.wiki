@@ -17,7 +17,7 @@
 - [👥 Users Service](#-users-service)
   - [Profile Routes](#profile-routes)
   - [Friends Routes](#friends-routes)
-- [:ping_pong: Game service]
+- [:ping_pong: Game service](#game-service)
   - [RL Routes](#rl-routes)
 - [:robot: AI Service](#-ai-service)
 - [📦 DTOs & Models](#-dtos--models)
