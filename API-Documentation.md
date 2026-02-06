@@ -1,10 +1,10 @@
-# 📚 REST API Documentation
+# REST API Documentation
 
 > Documentation complète des endpoints des services **Gateway**, **Auth** et **Users** du projet ft_transcendence.
 
 ---
 
-## 📋 Table des matières
+## Table des matières
 
 - [🌐 Gateway Service](#-gateway-service)
   - [Public Routes](#public-routes)
@@ -17,6 +17,7 @@
 - [👥 Users Service](#-users-service)
   - [Profile Routes](#profile-routes)
   - [Friends Routes](#friends-routes)
+- [:robot: AI Service](#-ai-service)
 - [📦 DTOs & Models](#-dtos--models)
 
 ---
@@ -51,13 +52,15 @@
 | **Auth** | POST | `/api/auth/admin/users/:id/disable-2fa` | Désactive la 2FA d'un utilisateur | 🔒 Admin | ✅ |
 | **Users** | GET | `/api/users/:id` | Récupère un profil par ID | 🔒 JWT | 👷 |
 | **Users** | GET | `/api/users/username/:username` | Récupère un profil par username | 🔒 JWT | ✅ |
-| **Users** | PATCH | `/api/users/avatar/:id` | Modifie l'avatar d'un utilisateur | 🔒 JWT | 👷 |
+| **Users** | PATCH | `/api/users/avatar/:username` | Modifie l'avatar d'un utilisateur | 🔒 JWT | ✅ |
 | **Users** | POST | `/users/` | Crée un profil (route interne) | 🔒 Internal | ✅ |
 | **Users** | GET | `/api/users/friends/:id` | Liste les amis d'un utilisateur | 🔒 JWT | 👷 |
 | **Users** | POST | `/api/users/friends` | Envoie une demande d'ami | 🔒 JWT | ✅ |
 | **Users** | PATCH | `/api/users/friends/:id/status` | Modifie le statut d'une amitié | 🔒 JWT | 👷 |
 | **Users** | PATCH | `/api/users/friends/:id/nickname` | Modifie le surnom d'un ami | 🔒 JWT | 👷 |
-| **Users** | DELETE | `/api/users/friends/:id` | Supprime une relation d'amitié | 🔒 JWT | 👷 |
+| **Users** | DELETE | `/api/users/friends/:id` | Supprime une relation d'amitié | 🔒 JWT | ✅ |
+| **AI** | POST | `/api/ai/predict` | Demande le mouvement de la raquette pour l'IA | 🔒 JWT | 👷 |
+
 
 **Légende :**
 - 🌍 **Public** : Accessible sans authentification
@@ -69,11 +72,11 @@
 
 ### Statistiques
 
-- **Total des routes** : 35
+- **Total des routes** : 36
 - **Routes publiques** : 7
-- **Routes authentifiées** : 24
+- **Routes authentifiées** : 25
 - **Routes admin** : 4
-- **Services** : 3 (Gateway, Auth, Users)
+- **Services** : 4 (Gateway, Auth, Users, AI)
 
 ---
 
@@ -1046,6 +1049,37 @@ Authorization: Bearer <token>
 
 ---
 
+## AI Service
+
+#### `POST /predict`
+
+Predicts the next move for the AI paddle.
+
+**Request Body:**
+
+```json
+{
+  "ball_x": 400,
+  "ball_y": 300,
+  "ball_velocity_x": 5,
+  "ball_velocity_y": -2,
+  "paddle_y": 250,
+  "opponent_y": 250
+}
+
+```
+
+**Response:**
+
+```json
+{
+  "action": 1  // 0=STOP, 1=UP, 2=DOWN
+}
+
+```
+
+---
+
 ## 📦 DTOs & Models
 
 ### ProfileDTO
@@ -1160,6 +1194,7 @@ interface JWTPayload {
 
 - [[Auth-Service|📖 Documentation complète du service Auth]]
 - [[Gateway-Service|🌐 Documentation du Gateway]]
+- [[AI-Service|:robot: Documentation de service IA]]
 - [[Restful-API|📚 Concepts REST et OpenAPI]]
 - [[Logging-and-Error-management|📝 Gestion des logs et erreurs]]
 - [[Prisma|🗄️ ORM et gestion de base de données]]
