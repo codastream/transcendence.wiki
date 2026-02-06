@@ -1,4 +1,4 @@
-# 🤖 AI Service
+# AI Service
 
 The **AI Service** is a standalone microservice responsible for providing an intelligent opponent in the "Player vs AI" game mode. It uses **Deep Reinforcement Learning** to predict the optimal paddle movement based on the current state of the game.
 
@@ -12,7 +12,7 @@ The **AI Service** is a standalone microservice responsible for providing an int
 
 ---
 
-## 🧠 Architecture
+## Architecture
 
 The service operates as a stateless API. The **Game Service** (Node.js) acts as the client, sending the game state to the AI Service every frame (or tick) and receiving a move in response.
 
@@ -31,7 +31,7 @@ sequenceDiagram
 
 ---
 
-## 🛠️ Tech Stack & Implementation
+## Tech Stack & Implementation
 
 ### Core Libraries
 
@@ -61,34 +61,9 @@ model = PPO(
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
-### `POST /predict`
-
-Predicts the next move for the AI paddle.
-
-**Request Body:**
-
-```json
-{
-  "ball_x": 400,
-  "ball_y": 300,
-  "ball_velocity_x": 5,
-  "ball_velocity_y": -2,
-  "paddle_y": 250,
-  "opponent_y": 250
-}
-
-```
-
-**Response:**
-
-```json
-{
-  "action": 1  // 0=STOP, 1=UP, 2=DOWN
-}
-
-```
+cf [[API Documentation]]
 
 ---
 
