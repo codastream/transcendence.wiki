@@ -144,7 +144,6 @@ docker compose up -d pong-ai --build
 * [[Game Service]] - The consumer of this API.
 * [[Reinforcement Learning]] - Theory behind PPO.
 
-Here is a helpful resource that explains the specific algorithm (PPO) used in your project:
-[[Introduction to Proximal Policy Optimization algorithm (PPO)](https://www.youtube.com/watch?v=lYP3cF2wqOY)](https://www.youtube.com/watch?v=lYP3cF2wqOY)
+## Resources
 
-This video is relevant because it breaks down the exact architecture (Actor-Critic) and math behind the PPO algorithm you are using to train your Pong agent.
+[Introduction to Proximal Policy Optimization algorithm (PPO)](https://www.youtube.com/watch?v=lYP3cF2wqOY)
