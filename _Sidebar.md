@@ -3,6 +3,7 @@
 ## 🏗️ Architecture
 * [[Gateway Service]] - API Gateway & JWT validation
 * [[Auth Service]] - Authentication & 2FA/TOTP
+* [[AI Service]] - AI opponent
 * [[API Documentation]] - OpenAPI/Swagger
 
 ## 🌐 Web Technologies
