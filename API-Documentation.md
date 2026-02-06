@@ -17,6 +17,8 @@
 - [👥 Users Service](#-users-service)
   - [Profile Routes](#profile-routes)
   - [Friends Routes](#friends-routes)
+- [:ping_pong: Game service]
+  - [RL Routes](#rl-routes)
 - [:robot: AI Service](#-ai-service)
 - [📦 DTOs & Models](#-dtos--models)
 
@@ -59,6 +61,9 @@
 | **Users** | PATCH | `/api/users/friends/:id/status` | Modifie le statut d'une amitié | 🔒 JWT | 👷 |
 | **Users** | PATCH | `/api/users/friends/:id/nickname` | Modifie le surnom d'un ami | 🔒 JWT | 👷 |
 | **Users** | DELETE | `/api/users/friends/:id` | Supprime une relation d'amitié | 🔒 JWT | ✅ |
+| **Game** | POST | `/api/game/rl/reset` | Réinitialise une session | 🔒 JWT | 👷 |
+| **Game** | POST | `/api/game/rl/step` | - | 🔒 JWT | 👷 |
+| **Game** | POST | `/api/game/rl/state` | État d'une session de jeu | 🔒 JWT | 👷 |
 | **AI** | POST | `/api/ai/predict` | Demande le mouvement de la raquette pour l'IA | 🔒 JWT | 👷 |
 
 
@@ -1046,6 +1051,18 @@ Authorization: Bearer <token>
 - `400 Bad Request` - ID invalide
 - `401 Unauthorized` - Non authentifié
 - `404 Not Found` - Relation inexistante
+
+---
+## GAME Service
+
+### RL Routes
+
+#### `POST /rl/step`
+
+#### `POST /rl/state`
+
+#### `POST /rl/reset`
+
 
 ---
 
