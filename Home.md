@@ -12,6 +12,7 @@
 | **🌐 Web** | [[Fastify]], [[React]], [[Prisma]], [[WebSockets]], [[Restful API]] |
 | **⛓️ Blockchain** | [[Avalanche]], [[Hardhat]], [[Solidity]], [[Open Zeppelin]] |
 | **🤖 AI & ML** | [[AI Service]], [[Python]], [[Reinforcement Learning]], [[PPO Algorithm]]
+| **🕗 Project Management** | [[Group organization]], [[UX Design]], [[AI Usage]] |
 | **🛠️ Dev Tools** | [[TypeScript]], [[Zod]], [[ESLint]], [[Vitest]], [[GitHub Actions]] |
 
 ---
