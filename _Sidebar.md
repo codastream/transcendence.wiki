@@ -5,6 +5,7 @@
 * [[Auth Service]] - Authentication & 2FA/TOTP
 * [[AI Service]] - AI opponent
 * [[API Documentation]] - OpenAPI/Swagger
+* [[DB Schema]] - Databases
 
 ## 🌐 Web Technologies
 ### Backend
