@@ -37,9 +37,9 @@ Client → Gateway → [Auth | Users | Game | Blockchain] Services
 |---------|------|-------------|---------------|
 | **Gateway** | 3000 | API Gateway, JWT validation locale, routage | [[Gateway Service]] |
 | **Auth** | 3001 | Authentification, 2FA/TOTP, génération JWT | [[Auth Service]] |
-| **Users** | 3002 | Profils utilisateurs, amis, historique matchs | *À documenter* |
-| **Game** | 3003 | Jeu Pong, WebSockets en temps réel | *À documenter* |
-| **Blockchain** | 3004 | Scores de tournois sur Avalanche | *À documenter* |
+| **Users** | 3002 | Profils utilisateurs, amis, historique matchs | [[User management Service]] |
+| **Game** | 3003 | Jeu Pong, WebSockets en temps réel |[[Game Service]] |
+| **Blockchain** | 3004 | Scores de tournois sur Avalanche | [[Blockchain Service]] |
 | **AI-opponent** | 3005 | Opposant IA (PPO Model) | [[AI Service]]
 
 </body></html>
