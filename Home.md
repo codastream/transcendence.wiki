@@ -7,7 +7,7 @@
 
 | Category | Pages |
 |----------|-------|
-| **🏗️ Architecture** | [[Gateway Service]], [[Auth Service]], [[User management Service]], [[Game Service]], [[AI Service]], [[Blockchain Service]], [[NPM workspaces]], [[API Documentation]] |
+| **🏛️ Architecture** | [[Gateway Service]], [[Auth Service]], [[User management Service]], [[Game Service]], [[AI Service]], [[Blockchain Service]], [[NPM workspaces]], [[API Documentation]], [[DB Schema]] |
 | **🔐 Security** | [[Logging and Error management]], [[OAuth 2.0]], [[Two-factor authentication]] |
 | **🌐 Web** | [[Fastify]], [[React]], [[Prisma]], [[WebSockets]], [[Restful API]] |
 | **⛓️ Blockchain** | [[Avalanche]], [[Hardhat]], [[Solidity]], [[Open Zeppelin]] |
@@ -16,7 +16,7 @@
 
 ---
 
-# 🏗️ Architecture
+# Architecture
 
 ## Microservices Overview
 
