@@ -8,7 +8,7 @@ Documentation of API Endpoints
 - [Gateway Service](#-gateway-service)
   - [Gateway Routes](#gateway-routes)
   - [Service Health Checks](#service-health-checks)
-- [�🔐 Auth Service](#-auth-service)
+- [🔐 Auth Service](#-auth-service)
   - [Public Routes](#public-routes)
   - [Authentication Routes](#authentication-routes)
   - [Profile Management](#profile-management)
